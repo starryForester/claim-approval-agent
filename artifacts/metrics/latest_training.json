@@ -1,0 +1,43 @@
+{
+  "trained_at_utc": "20260509_163449",
+  "winner": "xgboost",
+  "candidates": [
+    {
+      "name": "logreg",
+      "best_score_cv": 0.2643221444667066,
+      "best_params": {
+        "clf__C": 0.04661686413912769,
+        "clf__penalty": "l2"
+      },
+      "cv_results_summary": {
+        "mean_score_top": 0.2643221444667066,
+        "std_score_top": 0.026412887908822145,
+        "n_candidates_evaluated": 30
+      }
+    },
+    {
+      "name": "xgboost",
+      "best_score_cv": 0.3078354401643929,
+      "best_params": {
+        "clf__colsample_bytree": 0.7087039052821021,
+        "clf__learning_rate": 0.021150601975979937,
+        "clf__max_depth": 4,
+        "clf__min_child_weight": 3,
+        "clf__n_estimators": 296,
+        "clf__reg_alpha": 0.02481212435748693,
+        "clf__reg_lambda": 0.019432543711278852,
+        "clf__subsample": 0.9700746608321764
+      },
+      "cv_results_summary": {
+        "mean_score_top": 0.3078354401643929,
+        "std_score_top": 0.02855320098926746,
+        "n_candidates_evaluated": 30
+      }
+    }
+  ],
+  "training_rows": 2304,
+  "test_rows": 576,
+  "primary_metric": "average_precision",
+  "approval_decision_threshold": 0.5,
+  "model_path": "/home/nagy/Testing/output_folder/artifacts/models/claim_approval_xgboost_20260509_163449.joblib"
+}

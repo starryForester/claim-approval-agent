@@ -1,0 +1,32 @@
+## Decision context
+- decision: {{ decision }}
+- approval_probability: {{ approval_probability | round(4) }}
+- decline_probability: {{ decline_probability | round(4) }}
+- decision_threshold: {{ decision_threshold | round(2) }}
+
+## Raw claim (subset of fields)
+{{ raw_claim_json }}
+
+## Top factors pushing the model towards DECLINE (ordered by |SHAP|)
+{% if top_factors_for_decline %}
+{% for f in top_factors_for_decline -%}
+- {{ f.feature }} = {{ f.raw_value }} | shap = {{ '%+0.4f' | format(f.shap_value) }}
+{% endfor %}
+{% else %}
+(none)
+{% endif %}
+
+## Top factors pushing the model towards APPROVAL (ordered by |SHAP|)
+{% if top_factors_for_approval %}
+{% for f in top_factors_for_approval -%}
+- {{ f.feature }} = {{ f.raw_value }} | shap = {{ '%+0.4f' | format(f.shap_value) }}
+{% endfor %}
+{% else %}
+(none)
+{% endif %}
+
+## Customer narrative excerpt (truncated, redacted, may be in SE/NL/FI)
+{{ narrative_excerpt }}
+
+Now produce the JSON object exactly as specified in the system prompt.
+Do NOT add markdown fences, comments, or any prose outside the JSON.

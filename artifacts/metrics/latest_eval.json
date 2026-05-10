@@ -1,0 +1,196 @@
+{
+  "evaluated_at_utc": "20260509_163517",
+  "model_name": "xgboost",
+  "model_trained_at_utc": "20260509_163449",
+  "n_holdout": 576,
+  "headline_metrics": {
+    "pr_auc_decline": 0.24364941862461148,
+    "roc_auc_decline": 0.5961708394698085,
+    "brier_decline": 0.21248213827512621,
+    "f1_decline_at_05": 0.2857142857142857,
+    "precision_decline_at_05": 0.20918367346938777,
+    "recall_decline_at_05": 0.45054945054945056,
+    "f1_decline_tuned": 0.3087248322147651,
+    "precision_decline_tuned": 0.2222222222222222,
+    "recall_decline_tuned": 0.5054945054945055,
+    "tuned_threshold": 0.4870760142803192
+  },
+  "threshold_tuning": {
+    "threshold_decl_f1_max": 0.4870760142803192,
+    "f1_at_threshold": 0.3087248322147651,
+    "precision_at_threshold": 0.2222222222222222,
+    "recall_at_threshold": 0.5054945054945055
+  },
+  "slice_metrics": {
+    "country": {
+      "FI": {
+        "n": 33,
+        "decline_rate": 0.21212121212121213,
+        "predicted_decline_rate": 0.21212121212121213,
+        "pr_auc_decline": 0.3442126850740296
+      },
+      "NL": {
+        "n": 307,
+        "decline_rate": 0.1791530944625407,
+        "predicted_decline_rate": 0.46905537459283386,
+        "pr_auc_decline": 0.22172425962715364
+      },
+      "SE": {
+        "n": 236,
+        "decline_rate": 0.1228813559322034,
+        "predicted_decline_rate": 0.1906779661016949,
+        "pr_auc_decline": 0.35219727503361364
+      }
+    },
+    "claimType": {
+      "Accidental Damage": {
+        "n": 539,
+        "decline_rate": 0.15584415584415584,
+        "predicted_decline_rate": 0.3358070500927644,
+        "pr_auc_decline": 0.21678572535080895
+      },
+      "Liquid Damage": {
+        "n": 17,
+        "decline_rate": 0.23529411764705882,
+        "predicted_decline_rate": 0.35294117647058826,
+        "pr_auc_decline": NaN
+      },
+      "Theft": {
+        "n": 20,
+        "decline_rate": 0.15,
+        "predicted_decline_rate": 0.45,
+        "pr_auc_decline": NaN
+      }
+    },
+    "channel": {
+      "Email": {
+        "n": 31,
+        "decline_rate": 0.22580645161290322,
+        "predicted_decline_rate": 0.1935483870967742,
+        "pr_auc_decline": 0.40228818800247373
+      },
+      "Online Portal": {
+        "n": 533,
+        "decline_rate": 0.1575984990619137,
+        "predicted_decline_rate": 0.3545966228893058,
+        "pr_auc_decline": 0.24455223046884114
+      },
+      "Phone Call": {
+        "n": 12,
+        "decline_rate": 0.0,
+        "predicted_decline_rate": 0.08333333333333333,
+        "pr_auc_decline": NaN
+      }
+    },
+    "make": {
+      "WUAWEI": {
+        "n": 575,
+        "decline_rate": 0.1565217391304348,
+        "predicted_decline_rate": 0.3391304347826087,
+        "pr_auc_decline": 0.23896889197412166
+      },
+      "nan": {
+        "n": 1,
+        "decline_rate": 1.0,
+        "predicted_decline_rate": 1.0,
+        "pr_auc_decline": NaN
+      }
+    },
+    "coverage": {
+      "ADLD": {
+        "n": 466,
+        "decline_rate": 0.15879828326180256,
+        "predicted_decline_rate": 0.34549356223175964,
+        "pr_auc_decline": 0.2374989063147973
+      },
+      "ADLD/THEFT": {
+        "n": 110,
+        "decline_rate": 0.15454545454545454,
+        "predicted_decline_rate": 0.3181818181818182,
+        "pr_auc_decline": 0.2970877594231647
+      }
+    }
+  },
+  "global_feature_importance": [
+    {
+      "feature": "rrp",
+      "mean_abs_shap": 0.2506074607372284
+    },
+    {
+      "feature": "touchScreen",
+      "mean_abs_shap": 0.2232716679573059
+    },
+    {
+      "feature": "excessFee",
+      "mean_abs_shap": 0.0909447968006134
+    },
+    {
+      "feature": "issueDescLen",
+      "mean_abs_shap": 0.08879482746124268
+    },
+    {
+      "feature": "daysFromPolicyEndToRef",
+      "mean_abs_shap": 0.07323964685201645
+    },
+    {
+      "feature": "audio",
+      "mean_abs_shap": 0.06929002702236176
+    },
+    {
+      "feature": "issueDescRedactionRatio",
+      "mean_abs_shap": 0.06688550114631653
+    },
+    {
+      "feature": "balanceRRP",
+      "mean_abs_shap": 0.06451697647571564
+    },
+    {
+      "feature": "channel_Online Portal",
+      "mean_abs_shap": 0.05479917675256729
+    },
+    {
+      "feature": "issueDescWordCount",
+      "mean_abs_shap": 0.04120316356420517
+    },
+    {
+      "feature": "productName_NL_ADLD_1Y_UPFRONT_SMARTPHONE_Q4B4",
+      "mean_abs_shap": 0.03259047865867615
+    },
+    {
+      "feature": "model_WUAWEI-AAA9",
+      "mean_abs_shap": 0.029112786054611206
+    },
+    {
+      "feature": "policyDurationDays",
+      "mean_abs_shap": 0.026486387476325035
+    },
+    {
+      "feature": "productName_NL_MANDATORY_ADLD_12M_UPFRONT_SMARTPHONE_FOC_EPP",
+      "mean_abs_shap": 0.024059012532234192
+    },
+    {
+      "feature": "country_SE",
+      "mean_abs_shap": 0.020014045760035515
+    },
+    {
+      "feature": "productName_SE_ADLD_12M_MONTHLY_SMARTPHONE",
+      "mean_abs_shap": 0.019203785806894302
+    },
+    {
+      "feature": "diagFlagsAsserted",
+      "mean_abs_shap": 0.018570685759186745
+    },
+    {
+      "feature": "oldBalanceRRP",
+      "mean_abs_shap": 0.01775183528661728
+    },
+    {
+      "feature": "diagFlagsTrue",
+      "mean_abs_shap": 0.014434639364480972
+    },
+    {
+      "feature": "productName_NL_ADLD_24M_UPFRONT_SMARTPHONE",
+      "mean_abs_shap": 0.01042307261377573
+    }
+  ]
+}

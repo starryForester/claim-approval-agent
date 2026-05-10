@@ -1,0 +1,85 @@
+{
+  "top_features": [
+    {
+      "feature": "rrp",
+      "mean_abs_shap": 0.2506074607372284
+    },
+    {
+      "feature": "touchScreen",
+      "mean_abs_shap": 0.2232716679573059
+    },
+    {
+      "feature": "excessFee",
+      "mean_abs_shap": 0.0909447968006134
+    },
+    {
+      "feature": "issueDescLen",
+      "mean_abs_shap": 0.08879482746124268
+    },
+    {
+      "feature": "daysFromPolicyEndToRef",
+      "mean_abs_shap": 0.07323964685201645
+    },
+    {
+      "feature": "audio",
+      "mean_abs_shap": 0.06929002702236176
+    },
+    {
+      "feature": "issueDescRedactionRatio",
+      "mean_abs_shap": 0.06688550114631653
+    },
+    {
+      "feature": "balanceRRP",
+      "mean_abs_shap": 0.06451697647571564
+    },
+    {
+      "feature": "channel_Online Portal",
+      "mean_abs_shap": 0.05479917675256729
+    },
+    {
+      "feature": "issueDescWordCount",
+      "mean_abs_shap": 0.04120316356420517
+    },
+    {
+      "feature": "productName_NL_ADLD_1Y_UPFRONT_SMARTPHONE_Q4B4",
+      "mean_abs_shap": 0.03259047865867615
+    },
+    {
+      "feature": "model_WUAWEI-AAA9",
+      "mean_abs_shap": 0.029112786054611206
+    },
+    {
+      "feature": "policyDurationDays",
+      "mean_abs_shap": 0.026486387476325035
+    },
+    {
+      "feature": "productName_NL_MANDATORY_ADLD_12M_UPFRONT_SMARTPHONE_FOC_EPP",
+      "mean_abs_shap": 0.024059012532234192
+    },
+    {
+      "feature": "country_SE",
+      "mean_abs_shap": 0.020014045760035515
+    },
+    {
+      "feature": "productName_SE_ADLD_12M_MONTHLY_SMARTPHONE",
+      "mean_abs_shap": 0.019203785806894302
+    },
+    {
+      "feature": "diagFlagsAsserted",
+      "mean_abs_shap": 0.018570685759186745
+    },
+    {
+      "feature": "oldBalanceRRP",
+      "mean_abs_shap": 0.01775183528661728
+    },
+    {
+      "feature": "diagFlagsTrue",
+      "mean_abs_shap": 0.014434639364480972
+    },
+    {
+      "feature": "productName_NL_ADLD_24M_UPFRONT_SMARTPHONE",
+      "mean_abs_shap": 0.01042307261377573
+    }
+  ],
+  "n_features_total": 198
+}

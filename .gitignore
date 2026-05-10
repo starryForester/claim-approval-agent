@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — keep raw dataset under version control only if small enough; here we do
+data/processed/
+data/synthetic/
+
+# ML artefacts — timestamped builds ignored; keep latest if you want cloning without training
+artifacts/models/claim_approval_*.joblib
+artifacts/models/*.pkl
+artifacts/metrics/training_*.json
+artifacts/metrics/eval_*.json
+artifacts/metrics/eda_summary.json
+artifacts/metrics/demo_*.json
+artifacts/figures/*.png
+mlruns/
+
+# Secrets
+.env
+*.env.local
+
+# OS
+.DS_Store
+__MACOSX/
+
+# IDE
+.vscode/
+.idea/

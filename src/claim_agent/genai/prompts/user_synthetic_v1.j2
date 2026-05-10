@@ -1,0 +1,21 @@
+Generate ONE synthetic claim that satisfies the following scenario spec.
+
+Scenario spec
+- claim_type:     {{ spec.claim_type }}
+- target_outcome: {{ spec.target_outcome }}
+- country:        {{ spec.country }}
+- denial_pattern: {{ spec.denial_pattern or "(none — generate a realistic outcome consistent with the spec)" }}
+
+{% if reference_examples %}
+Reference style — these are real claims of the same type/country, redacted:
+{% for ex in reference_examples -%}
+- "{{ ex }}"
+{% endfor %}
+{% endif %}
+
+Constraints reminder
+- Narrative language matches `country`.
+- For "Declined" outcomes, embed a believable hint of the denial pattern in
+  the narrative (without using the words "decline" or "denied").
+- For "Borderline" outcomes, give partial evidence both ways.
+- Output JSON ONLY, no markdown fences.

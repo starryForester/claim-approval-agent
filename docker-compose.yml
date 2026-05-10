@@ -1,0 +1,25 @@
+# Docker Compose — local dev only. Adjust paths/env if needed.
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: claim-approval-agent:dev
+    container_name: claim-approval-api
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=local
+      - LOG_LEVEL=INFO
+      # Provide an OpenAI-compatible endpoint here to switch off the offline
+      # backend; the service stays fully functional either way.
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - OPENAI_BASE_URL=${OPENAI_BASE_URL:-https://api.openai.com/v1}
+      - LLM_MODEL=${LLM_MODEL:-gpt-4o-mini}
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    restart: unless-stopped

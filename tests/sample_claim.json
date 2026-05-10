@@ -1,0 +1,25 @@
+{
+  "claim": {
+    "claimType": "Theft",
+    "country": "SE",
+    "coverage": "ADLD/THEFT",
+    "productName": "SE_ADLD+THEFT_12M_MONTHLY_SMARTPHONE",
+    "productCode": "SEADLDTHEFT12",
+    "policyStatus": "Active",
+    "deviceType": "smartphone",
+    "make": "WUAWEI",
+    "model": "WUAWEI-AAA1",
+    "channel": "Online Portal",
+    "relationship": "self",
+    "excessFee": 1989,
+    "rrp": 11990,
+    "balanceRRP": 11990,
+    "oldBalanceRRP": 11990,
+    "deviceCost": 0,
+    "policyStartDate": "2022-04-01",
+    "policyEndDate": "2023-04-01",
+    "purchaseDate": "2022-04-01",
+    "issueDesc": "Telefonen blev ***** under semestern; polisanmäldes på plats."
+  },
+  "personas": ["customer", "claims_adjuster", "compliance_auditor"]
+}
